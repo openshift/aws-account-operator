@@ -1,10 +1,10 @@
-FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v4.21 AS builder
+FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v4.21@sha256:0ac40443498dc510536da9d5dec657e8f2601008cb1a63a1c7a01bcc52f4640f AS builder
 ARG SAAS_OPERATOR_DIR
 COPY ${SAAS_OPERATOR_DIR} manifests
 RUN initializer --permissive
 
 # ubi-micro does not work for clusters with fips enabled unless we make OpenSSL available
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796101129
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796101129@sha256:5b61e076a4f213441175e0b7b48f4c0ddd574760d78fddb098c426e0417d1fe3
 
 COPY --from=builder /bin/registry-server /bin/registry-server
 COPY --from=builder /bin/grpc_health_probe /bin/grpc_health_probe
