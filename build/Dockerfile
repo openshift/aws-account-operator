@@ -10,7 +10,7 @@ WORKDIR ${OPERATOR_PATH}
 
 RUN make go-build FIPS_ENABLED=${FIPS_ENABLED}
 
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1795198179
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796101129@sha256:5b61e076a4f213441175e0b7b48f4c0ddd574760d78fddb098c426e0417d1fe3
 ENV OPERATOR_BIN=aws-account-operator
 
 WORKDIR /root/
