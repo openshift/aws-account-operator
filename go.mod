@@ -3,38 +3,38 @@ module github.com/openshift/aws-account-operator
 go 1.25.9
 
 require (
-	github.com/avast/retry-go v2.6.1+incompatible
-	github.com/aws/aws-sdk-go-v2 v1.41.7
-	github.com/aws/aws-sdk-go-v2/config v1.32.18
-	github.com/aws/aws-sdk-go-v2/credentials v1.19.17
-	github.com/aws/aws-sdk-go-v2/service/account v1.31.0
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.304.0
-	github.com/aws/aws-sdk-go-v2/service/iam v1.53.10
-	github.com/aws/aws-sdk-go-v2/service/organizations v1.51.4
-	github.com/aws/aws-sdk-go-v2/service/route53 v1.62.7
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.102.0
-	github.com/aws/aws-sdk-go-v2/service/servicequotas v1.35.0
-	github.com/aws/aws-sdk-go-v2/service/sts v1.42.1
-	github.com/aws/aws-sdk-go-v2/service/support v1.31.23
-	github.com/aws/smithy-go v1.25.1
-	github.com/go-logr/logr v1.3.0
-	github.com/google/go-cmp v0.6.0
+	github.com/avast/retry-go v2.7.0+incompatible
+	github.com/aws/aws-sdk-go-v2 v1.49.1
+	github.com/aws/aws-sdk-go-v2/config v1.33.28
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.9
+	github.com/aws/aws-sdk-go-v2/service/account v1.42.15
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.352.1
+	github.com/aws/aws-sdk-go-v2/service/iam v1.70.1
+	github.com/aws/aws-sdk-go-v2/service/organizations v1.64.1
+	github.com/aws/aws-sdk-go-v2/service/route53 v1.73.4
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.2
+	github.com/aws/aws-sdk-go-v2/service/servicequotas v1.43.16
+	github.com/aws/aws-sdk-go-v2/service/sts v1.55.1
+	github.com/aws/aws-sdk-go-v2/service/support v1.43.4
+	github.com/aws/smithy-go v1.29.0
+	github.com/go-logr/logr v1.4.4
+	github.com/google/go-cmp v0.7.0
 	github.com/onsi/ginkgo v1.16.5
-	github.com/onsi/ginkgo/v2 v2.6.0
-	github.com/onsi/gomega v1.24.1
-	github.com/openshift/api v0.0.0-20220414050251-a83e6f8f1d50
+	github.com/onsi/ginkgo/v2 v2.35.0
+	github.com/onsi/gomega v1.44.0
+	github.com/openshift/api af5d93487e0a
 	github.com/openshift/aws-account-operator/api v0.0.0-00010101000000-000000000000
 	github.com/openshift/operator-custom-metrics v0.5.1
-	github.com/operator-framework/operator-lib v0.11.0
-	github.com/prometheus/client_golang v1.14.0
+	github.com/operator-framework/operator-lib v0.19.0
+	github.com/prometheus/client_golang v1.24.1
 	github.com/rkt/rkt v1.30.0
-	github.com/stretchr/testify v1.8.4
-	go.uber.org/mock v0.4.0
+	github.com/stretchr/testify v1.12.1
+	go.uber.org/mock v0.6.0
 	gopkg.in/yaml.v2 v2.4.0
-	k8s.io/api v0.26.1
-	k8s.io/apimachinery v0.26.1
-	k8s.io/client-go v0.26.1
-	sigs.k8s.io/controller-runtime v0.14.6
+	k8s.io/api v0.35.11
+	k8s.io/apimachinery v0.35.11
+	k8s.io/client-go v0.35.11
+	sigs.k8s.io/controller-runtime v0.23.3
 )
 
 replace github.com/openshift/aws-account-operator/api => ./api
