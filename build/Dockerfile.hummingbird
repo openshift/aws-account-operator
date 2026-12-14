@@ -10,7 +10,7 @@ WORKDIR ${OPERATOR_PATH}
 
 RUN make go-build FIPS_ENABLED=${FIPS_ENABLED}
 
-FROM registry.access.redhat.com/hi/go:1.27.4
+FROM registry.access.redhat.com/hi/go:1.27.5
 ENV OPERATOR_BIN=aws-account-operator
 
 WORKDIR /root/
