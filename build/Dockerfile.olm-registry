@@ -1,4 +1,4 @@
-FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v4.21 AS builder
+FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v5.0.0@sha256:7e8a410a874b36221b213b5c04058662175e0d2a191d2e45327b8ade787a6216 AS builder
 ARG SAAS_OPERATOR_DIR
 COPY ${SAAS_OPERATOR_DIR} manifests
 RUN initializer --permissive
